@@ -1,6 +1,6 @@
 cask "opendeck" do
-  version "0.2.0"
-  sha256 "b7757d5c51b5e7e435777adea9a18ed3a0f9a36dd5061e90295dd415c6323f5e"
+  version "0.2.1"
+  sha256 "422c28669b7b22b8e8151de3ba1472b904ee9d40e450da940f41627b0908d1e3"
 
   url "https://github.com/blackjune67/OpenDeck/releases/download/v#{version}/OpenDeck-#{version}-arm64.dmg"
   name "OpenDeck"
